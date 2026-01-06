@@ -34,7 +34,7 @@ O objetivo deste repositório é demonstrar como o GitHub Copilot pode ser uma f
     ```
 2. Navegue até o diretório do projeto:
     ```bash
-    cd seu-repositorio
+    cd Resolvendo-C-digos-em-Python-com-o-Github-Copilot
     ```
 3. Explore os exemplos e aprenda com os códigos fornecidos.
 
